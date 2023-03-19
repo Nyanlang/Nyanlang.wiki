@@ -4,6 +4,21 @@
 
 초기 버전은 Brainfuck을 기반으로 1시간만에 작성되었다냥.
 
+# 설치다냥..
+
+간단하게 설치할 수 있다냥.  
+바로 pypi를 통해서다냥.  
+
+먼저 nyanlang 패키지를 설치해야 한다냥.
+```
+$ pip install nyanlang
+```
+
+이후 다음과 같이 nyanlang의 소스코드를 실행할 수 있다냥.
+```
+$ nyan example.nyan
+```
+
 # Brainfuck과의 비교다냥..
 
 아래는 비교 표다냥.
