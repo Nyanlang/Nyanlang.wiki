@@ -16,7 +16,7 @@ $ pip install nyanlang
 
 이후 다음과 같이 nyanlang의 소스코드를 실행할 수 있다냥.
 ```
-$ nyan example.nyan
+$ nyan run example.nyan
 ```
 
 # Brainfuck과의 비교다냥..
